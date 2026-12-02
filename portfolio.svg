@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400">
+<style>
+  text { font-family: Arial, sans-serif; }
+  rect { transition: fill 0.2s; }
+  rect:hover { fill: #334155; }
+</style>
+  <rect width="100%" height="100%" fill="#add197"/>
+  <image href="photo.jpg" x="60" y="60" width="80" height="80" clip-path="url(#circle)"/>
+  <text x="60" y="120" font-size="48" fill="#fff" font-weight="bold">Jazil Jafar</text>
+<text x="60" y="170" font-size="22" fill="#ffffff">Frontend Developer</text>
+<rect x="60" y="240" width="880" height="200" rx="16" fill="#1e293b"/>
+<text x="90" y="290" font-size="26" fill="#fff" font-weight="bold">About</text>
+<text x="90" y="330" font-size="18" fill="#cbd5e1">I build clean, fast websites with SVG and JavaScript.</text>
+<g transform="translate(60,500)">
+  <rect width="420" height="220" rx="16" fill="#8c6d98"/>
+  <text x="24" y="48" font-size="22" fill="#f6f6f6" font-weight="bold">Portfolio</text>
+  <text x="24" y="84" font-size="16" fill="#c29440">A personal project.</text>
+</g>
+<a href="jazilhani@gmail.com">
+  <text x="60" y="900" font-size="40" fill="#ffffff">Email me</text>
+</a>
+
+</svg>
